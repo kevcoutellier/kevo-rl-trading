@@ -1,0 +1,24 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Data & artifacts (large / generated)
+kevo_v61_tensortrade/data/
+kevo_v61_tensortrade/checkpoints/
+kevo_v61_tensortrade/logs/
+kevo_v61_tensortrade/results/
+kevo_v61_tensortrade/state/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
